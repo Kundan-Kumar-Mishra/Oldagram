@@ -33,22 +33,23 @@ const posts = [
 
 let htmlElement = "";
 for (let i = 0; i < posts.length; i++) {
+     const {avatar, name, location, post, likes, username, comment} = posts[i];
      htmlElement += `<section>
                 <div class="other-user-info">
-                    <img class="user-avatar" src=${posts[i].avatar} alt="Avatar of Vincent van Goghm">
-                    <p class="user-full-name">${posts[i].name}</p>
-                    <p class="user-location">${posts[i].location}</p>
+                    <img class="user-avatar" src=${avatar} alt="Avatar of Vincent van Goghm">
+                    <p class="user-full-name">${name}</p>
+                    <p class="user-location">${location}</p>
                 </div>
-                <img class="post" src=${posts[i].post} alt="post of vangogh">
+                <img class="post" src=${post} alt="post of vangogh">
                 <div class="icons">
                     <img class="icon like-btn" src="images/icon-heart.png" alt="heart-icon">
                     <img class="icon" src="images/icon-comment.png" alt="comment-icon">
                     <img class="icon" src="images/icon-dm.png" alt="dm-icon">
                 </div>
                 <p class="likes-count">
-                   <span class="likes-num">${posts[i].likes}</span> likes
+                   <span class="likes-num">${likes}</span> likes
                 </p>
-                <p class="comment"><span>${posts[i].username}</span>,  ${posts[i].comment}</p>
+                <p class="comment"><span>${username}</span>,  ${comment}</p>
 
             </section>`;
 
